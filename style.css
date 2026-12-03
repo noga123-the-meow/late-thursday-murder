@@ -412,20 +412,6 @@ button:active {
   text-decoration: underline; 
 }
 
-.hannah {
-  position: relative;
-  overflow: visible;
-}
-
-.hana_pic {
-  background: #211932 url('hana_pic.jpg') center;
-  position: absolute;
-
-  width: 280px;
-  height: auto;
-
-  right: -180px;
-  bottom: 0;
 
   z-index: 10;
   pointer-events: none;
